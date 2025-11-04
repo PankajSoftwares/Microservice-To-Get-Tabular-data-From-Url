@@ -1,0 +1,5 @@
+com\example\userdatamicroservice\UserDataMicroserviceApplication.class
+com\example\userdatamicroservice\model\User.class
+com\example\userdatamicroservice\service\UserService.class
+com\example\userdatamicroservice\controller\UserController.class
+com\example\userdatamicroservice\model\Address.class
