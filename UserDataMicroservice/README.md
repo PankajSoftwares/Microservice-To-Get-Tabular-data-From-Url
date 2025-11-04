@@ -60,3 +60,7 @@ This is a Spring Boot microservice named **UserDataMicroservice** that fetches u
 
 ### HTML Table View
 The `/users` endpoint displays a responsive Bootstrap table with columns: ID, Name, Username, Email, Phone, Website, City.
+
+#### Screenshots
+- ![JSON API Response](docs/screenshots/json-api-response.png)
+- ![HTML Table View](docs/screenshots/html-table-view.png)
